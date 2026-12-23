@@ -4,6 +4,8 @@ Inspect and edit IK retargeting, skeletal structures, sockets, skin weights and 
 
 Public documentation for the commercial Fab plugin from Corivo. This repository contains documentation only. The plugin source, binaries and project files are distributed separately through Fab.
 
+**[Get it on Fab](https://www.fab.com/listings/da5910e4-49c5-4f26-992b-042d800a30b5)**
+
 <!-- AI_SETUP_PROMPT_START -->
 ## Set up with your AI assistant
 
